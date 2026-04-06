@@ -1,0 +1,4 @@
+com\phenikaa\bookstore\model\Book.class
+com\phenikaa\bookstore\repository\BookRepository.class
+com\phenikaa\bookstore\BookstoreApplication.class
+com\phenikaa\bookstore\controller\BookController.class
